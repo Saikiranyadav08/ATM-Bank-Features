@@ -1,0 +1,89 @@
+ATM Machine Project in Python
+
+Introduction 
+
+The ATM Machine Project in Python is a simulation of a real-world ATM system that provides essential banking functionalities such as user authentication, balance inquiry, deposits, withdrawals, PIN changes, transaction history, and fund transfers. The system is designed to be modular, with each feature implemented in a separate module, ensuring clarity and maintainability. It uses Python dictionaries to store account information and transaction records, while timestamps are added to each transaction using the built-in datetime library. The project also displays the current date and time at the start of each session and enforces security measures, such as requiring users to log in again after a PIN change. This project demonstrates practical application of core Python concepts, including functions, data structures, loops, and modular programming.
+
+Libraries Used
+
+The project uses only built-in Python libraries:
+
+datetime: Used to get the current date and time for displaying on the ATM and logging transaction timestamps.
+
+Functions Used
+
+authenticate(account_no, pin) – Checks if the entered account number and PIN are valid.
+
+check_balance(account_no) – Returns the current balance of the account.
+
+deposit(account_no, amount) – Adds the entered amount to balance and logs the transaction with a timestamp.
+
+withdraw(account_no, amount) – Deducts the amount from balance if sufficient and logs the transaction.
+
+get_history(account_no) – Returns all transaction records for the account.
+
+change_pin(account_no, old_pin, new_pin) – Updates the account PIN if old PIN is correct, logs the change, and forces re-login.
+
+transfer(sender_acc, receiver_acc, amount) – Transfers money between accounts and logs transactions for both sender and receiver.
+
+get_date() – Returns current date in DD-MM-YYYY format.
+
+get_time() – Returns current time in HH:MM AM/PM format.
+
+get_timestamp() – Returns combined date and time for transaction logging.
+
+menu() – Displays ATM options and returns the user’s choice.
+
+Brief Explanation of the Project
+
+The ATM Machine Project in Python simulates a real-world ATM system with multiple banking functionalities. The project is modular, with each feature implemented in a separate module for clarity and maintainability.
+
+Key Features
+
+User Authentication:
+
+Users enter their account number and PIN to access the ATM.
+
+Ensures security before performing any transactions.
+
+2. Balance Inquiry:
+
+Displays the current account balance.
+
+3. Deposit & Withdraw:
+
+Users can deposit or withdraw money.
+
+Every transaction is logged with a timestamp.
+
+4. Transaction History:
+
+Maintains a record of deposits, withdrawals, PIN changes, and fund transfers.
+
+Each record includes the date and time.
+
+5. PIN Change:
+
+Users can change their PIN.
+
+After a PIN change, the system requires the user to log in again with the new PIN for security.
+
+6. Fund Transfer:
+
+Users can transfer money to another account within the system.
+
+Transactions are logged for both the sender and receiver accounts.
+
+7. Date & Time Display:
+
+Shows the current date and time when the ATM session starts, similar to real ATMs.
+
+8. Technical Details
+
+Uses Python dictionaries to store account details, balances, and transaction history.
+
+Modular design allows for clear separation of features.
+
+Functions are used to encapsulate logic, making the code organized and reusable.
+
+Demonstrates core Python concepts like data structures, functions, loops, and modular programming.
